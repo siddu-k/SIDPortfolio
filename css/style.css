@@ -78,19 +78,9 @@ header {
     z-index: 10;
 }
 
-.logo {
-    font-size: 2.2rem;
-    font-weight: 400;
-    font-family: 'Inter', sans-serif;
-    text-decoration: underline;
-    text-underline-offset: 8px;
-    text-decoration-thickness: 2px;
-    letter-spacing: -0.02em;
-}
-
 .diagonal-lines {
     position: absolute;
-    left: 200px;
+    left: 20px;
     top: 15px;
     width: 140px;
     height: 90px;
